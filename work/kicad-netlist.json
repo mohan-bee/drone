@@ -1,0 +1,3918 @@
+{
+  "components": [
+    {
+      "reference": "C1",
+      "value": "10u",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C10",
+      "value": "1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C11",
+      "value": "0.1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C12",
+      "value": "0.1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C13",
+      "value": "0.1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C14",
+      "value": "10uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C15",
+      "value": "1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C16",
+      "value": "1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C17",
+      "value": "1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C18",
+      "value": "1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C2",
+      "value": "470pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C3",
+      "value": "2.2uF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "lib_id": "Device:C_Polarized"
+    },
+    {
+      "reference": "C4",
+      "value": "10u",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C5",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C6",
+      "value": "0.1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C7",
+      "value": "10uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C8",
+      "value": "1uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "C9",
+      "value": "10uf",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lib_id": "Device:C"
+    },
+    {
+      "reference": "D1",
+      "value": "SS34",
+      "footprint": "Diode_SMD:D_SMA",
+      "lib_id": "Diode:US1A"
+    },
+    {
+      "reference": "D2",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-323",
+      "lib_id": "Diode:1N4148W"
+    },
+    {
+      "reference": "D3",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-323",
+      "lib_id": "Diode:1N4148W"
+    },
+    {
+      "reference": "D4",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-323",
+      "lib_id": "Diode:1N4148W"
+    },
+    {
+      "reference": "D5",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-323",
+      "lib_id": "Diode:1N4148W"
+    },
+    {
+      "reference": "IC1",
+      "value": "TP4056",
+      "footprint": "tp4056:SOIC127P600X175-9N",
+      "lib_id": "TP4056-42-ESOP8:TP4056-42-ESOP8"
+    },
+    {
+      "reference": "J1",
+      "value": "USB_C_Receptacle_USB2.0",
+      "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "lib_id": "downloader-rescue:USB_C_Receptacle_USB2.0-Connector"
+    },
+    {
+      "reference": "J2",
+      "value": "Conn_01x02_Female",
+      "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+      "lib_id": "Connector:Conn_01x02_Female"
+    },
+    {
+      "reference": "J3",
+      "value": " B2B-PH-SM4-TB(LF)(SN) ",
+      "footprint": "Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical",
+      "lib_id": "Connector_Generic:Conn_01x02"
+    },
+    {
+      "reference": "J4",
+      "value": "Conn_01x02_Female",
+      "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+      "lib_id": "Connector:Conn_01x02_Female"
+    },
+    {
+      "reference": "J5",
+      "value": "Conn_01x02_Female",
+      "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+      "lib_id": "Connector:Conn_01x02_Female"
+    },
+    {
+      "reference": "J6",
+      "value": "Conn_01x02_Female",
+      "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal",
+      "lib_id": "Connector:Conn_01x02_Female"
+    },
+    {
+      "reference": "J8",
+      "value": "Conn_01x06_Female",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "lib_id": "Connector:Conn_01x06_Female"
+    },
+    {
+      "reference": "J9",
+      "value": "Conn_01x06_Female",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "lib_id": "Connector:Conn_01x06_Female"
+    },
+    {
+      "reference": "LED1",
+      "value": "POW_LED",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "lib_id": "Device:LED"
+    },
+    {
+      "reference": "LED2",
+      "value": "CHG",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "lib_id": "Device:LED"
+    },
+    {
+      "reference": "LED3",
+      "value": "CHG",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "lib_id": "Device:LED"
+    },
+    {
+      "reference": "LED4",
+      "value": "LED",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "lib_id": "Device:LED"
+    },
+    {
+      "reference": "LED5",
+      "value": "LED",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "lib_id": "Device:LED"
+    },
+    {
+      "reference": "LED6",
+      "value": "LED",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "lib_id": "Device:LED"
+    },
+    {
+      "reference": "R1",
+      "value": "470R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R10",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R11",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R12",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R13",
+      "value": "4.7k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R14",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R15",
+      "value": "1K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R16",
+      "value": "1K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R17",
+      "value": "1K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R18",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R19",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R2",
+      "value": "100K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R20",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R21",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R3",
+      "value": "1.3K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R4",
+      "value": "1.3K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R5",
+      "value": "47.5k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R6",
+      "value": "22.1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R7",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R8",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "R9",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "Rprog1",
+      "value": "3.3K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "SW1",
+      "value": "K3-1280S-F1 ",
+      "footprint": "ESP32_TouchDown_lib:slide switch spdt",
+      "lib_id": "Switch:SW_SPDT"
+    },
+    {
+      "reference": "T1",
+      "value": "SI2302DS-T1",
+      "footprint": "SI2302DS-T1:SOT95P237X112-3N",
+      "lib_id": "SI2302DS-T1:SI2302DS-T1"
+    },
+    {
+      "reference": "T2",
+      "value": "SI2302DS-T1",
+      "footprint": "SI2302DS-T1:SOT95P237X112-3N",
+      "lib_id": "SI2302DS-T1:SI2302DS-T1"
+    },
+    {
+      "reference": "T3",
+      "value": "SI2302DS-T1",
+      "footprint": "SI2302DS-T1:SOT95P237X112-3N",
+      "lib_id": "SI2302DS-T1:SI2302DS-T1"
+    },
+    {
+      "reference": "T4",
+      "value": "SI2302DS-T1",
+      "footprint": "SI2302DS-T1:SOT95P237X112-3N",
+      "lib_id": "SI2302DS-T1:SI2302DS-T1"
+    },
+    {
+      "reference": "U1",
+      "value": "100K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "U2",
+      "value": "AO3401",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lib_id": "ESP32_TouchDown:DMG3415U-7"
+    },
+    {
+      "reference": "U3",
+      "value": "MIC5219-3.3YM5",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "lib_id": "Regulator_Linear:MIC5219-3.3YM5"
+    },
+    {
+      "reference": "U4",
+      "value": "100K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "U5",
+      "value": "100K",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lib_id": "Device:R"
+    },
+    {
+      "reference": "U6",
+      "value": "CP2102N-Axx-xQFN28",
+      "footprint": "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm",
+      "lib_id": "Interface_USB:CP2102N-Axx-xQFN28"
+    },
+    {
+      "reference": "U7",
+      "value": "DDC114TU-7-F",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "lib_id": "downloader-rescue:DDC114TU-7-F-my"
+    },
+    {
+      "reference": "U8",
+      "value": "ESP32-WROOM-32",
+      "footprint": "RF_Module:ESP32-WROOM-32",
+      "lib_id": "RF_Module:ESP32-WROOM-32"
+    },
+    {
+      "reference": "U9",
+      "value": "MPU-6050",
+      "footprint": "MPU6050:MPU6050",
+      "lib_id": "MPU-6050:MPU-6050"
+    }
+  ],
+  "nets": [
+    {
+      "name": "+3V3",
+      "labels": [
+        "+3V3"
+      ],
+      "pins": [
+        {
+          "reference": "C10",
+          "value": "1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            129.032,
+            102.108
+          ]
+        },
+        {
+          "reference": "C14",
+          "value": "10uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            274.32,
+            140.208
+          ]
+        },
+        {
+          "reference": "C3",
+          "value": "2.2uF",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            91.948,
+            39.116
+          ]
+        },
+        {
+          "reference": "C4",
+          "value": "10u",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            97.155,
+            39.116
+          ]
+        },
+        {
+          "reference": "C9",
+          "value": "10uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            123.19,
+            102.108
+          ]
+        },
+        {
+          "reference": "J8",
+          "value": "Conn_01x06_Female",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            261.874,
+            48.514
+          ]
+        },
+        {
+          "reference": "R1",
+          "value": "470R",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            101.219,
+            38.1
+          ]
+        },
+        {
+          "reference": "R10",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            142.748,
+            96.774
+          ]
+        },
+        {
+          "reference": "R11",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            182.118,
+            96.774
+          ]
+        },
+        {
+          "reference": "R12",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            249.682,
+            95.25
+          ]
+        },
+        {
+          "reference": "R14",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            252.222,
+            95.25
+          ]
+        },
+        {
+          "reference": "U3",
+          "value": "MIC5219-3.3YM5",
+          "pin": "5",
+          "pin_name": "OUT",
+          "coord": [
+            85.852,
+            37.846
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "2",
+          "pin_name": "VDD",
+          "coord": [
+            165.1,
+            99.568
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "13",
+          "pin_name": "VDD",
+          "coord": [
+            270.002,
+            139.192
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "8",
+          "pin_name": "VLOGIC",
+          "coord": [
+            249.682,
+            156.972
+          ]
+        }
+      ]
+    },
+    {
+      "name": "+5V",
+      "labels": [
+        "+5V"
+      ],
+      "pins": [
+        {
+          "reference": "D1",
+          "value": "SS34",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            56.896,
+            37.846
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A4",
+          "pin_name": "VBUS",
+          "coord": [
+            52.324,
+            37.846
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A9",
+          "pin_name": "VBUS",
+          "coord": [
+            52.324,
+            37.846
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B4",
+          "pin_name": "VBUS",
+          "coord": [
+            52.324,
+            37.846
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B9",
+          "pin_name": "VBUS",
+          "coord": [
+            52.324,
+            37.846
+          ]
+        },
+        {
+          "reference": "U1",
+          "value": "100K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            55.88,
+            38.608
+          ]
+        },
+        {
+          "reference": "U2",
+          "value": "AO3401",
+          "pin": "1",
+          "pin_name": "G",
+          "coord": [
+            57.658,
+            27.432
+          ]
+        }
+      ]
+    },
+    {
+      "name": "+BATT/GND/PWR_FLAG",
+      "labels": [
+        "+BATT",
+        "GND",
+        "PWR_FLAG"
+      ],
+      "pins": [
+        {
+          "reference": "C1",
+          "value": "10u",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            65.278,
+            46.736
+          ]
+        },
+        {
+          "reference": "C10",
+          "value": "1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            129.032,
+            109.728
+          ]
+        },
+        {
+          "reference": "C11",
+          "value": "0.1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            142.748,
+            113.03
+          ]
+        },
+        {
+          "reference": "C12",
+          "value": "0.1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            254.762,
+            167.894
+          ]
+        },
+        {
+          "reference": "C13",
+          "value": "0.1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            270.256,
+            109.474
+          ]
+        },
+        {
+          "reference": "C14",
+          "value": "10uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            274.32,
+            147.828
+          ]
+        },
+        {
+          "reference": "C15",
+          "value": "1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            34.798,
+            193.802
+          ]
+        },
+        {
+          "reference": "C16",
+          "value": "1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            80.01,
+            194.056
+          ]
+        },
+        {
+          "reference": "C17",
+          "value": "1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            124.968,
+            194.564
+          ]
+        },
+        {
+          "reference": "C18",
+          "value": "1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            168.656,
+            194.564
+          ]
+        },
+        {
+          "reference": "C2",
+          "value": "470pF",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            86.106,
+            51.054
+          ]
+        },
+        {
+          "reference": "C3",
+          "value": "2.2uF",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            91.948,
+            46.736
+          ]
+        },
+        {
+          "reference": "C4",
+          "value": "10u",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            97.155,
+            46.736
+          ]
+        },
+        {
+          "reference": "C5",
+          "value": "10uF",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            157.48,
+            55.118
+          ]
+        },
+        {
+          "reference": "C5",
+          "value": "10uF",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            157.48,
+            62.738
+          ]
+        },
+        {
+          "reference": "C6",
+          "value": "0.1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            26.416,
+            112.014
+          ]
+        },
+        {
+          "reference": "C7",
+          "value": "10uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            37.592,
+            112.014
+          ]
+        },
+        {
+          "reference": "C8",
+          "value": "1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            71.882,
+            103.886
+          ]
+        },
+        {
+          "reference": "C9",
+          "value": "10uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            123.19,
+            109.728
+          ]
+        },
+        {
+          "reference": "D2",
+          "value": "1N4148W",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            29.972,
+            193.802
+          ]
+        },
+        {
+          "reference": "D3",
+          "value": "1N4148W",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            75.184,
+            194.056
+          ]
+        },
+        {
+          "reference": "D4",
+          "value": "1N4148W",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            120.142,
+            194.564
+          ]
+        },
+        {
+          "reference": "D5",
+          "value": "1N4148W",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            163.83,
+            194.564
+          ]
+        },
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "1",
+          "pin_name": "TEMP",
+          "coord": [
+            120.65,
+            38.608
+          ]
+        },
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "3",
+          "pin_name": "GND",
+          "coord": [
+            120.65,
+            43.688
+          ]
+        },
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "5",
+          "pin_name": "BAT",
+          "coord": [
+            151.13,
+            46.228
+          ]
+        },
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "9",
+          "pin_name": "EP",
+          "coord": [
+            135.89,
+            58.928
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A1",
+          "pin_name": "GND",
+          "coord": [
+            37.084,
+            75.946
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A12",
+          "pin_name": "GND",
+          "coord": [
+            37.084,
+            75.946
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B1",
+          "pin_name": "GND",
+          "coord": [
+            37.084,
+            75.946
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B12",
+          "pin_name": "GND",
+          "coord": [
+            37.084,
+            75.946
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "S1",
+          "pin_name": "SHIELD",
+          "coord": [
+            29.464,
+            75.946
+          ]
+        },
+        {
+          "reference": "J2",
+          "value": "Conn_01x02_Female",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            42.418,
+            193.04
+          ]
+        },
+        {
+          "reference": "J3",
+          "value": " B2B-PH-SM4-TB(LF)(SN) ",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            160.782,
+            53.848
+          ]
+        },
+        {
+          "reference": "J3",
+          "value": " B2B-PH-SM4-TB(LF)(SN) ",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            160.782,
+            56.388
+          ]
+        },
+        {
+          "reference": "J4",
+          "value": "Conn_01x02_Female",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            176.276,
+            193.802
+          ]
+        },
+        {
+          "reference": "J5",
+          "value": "Conn_01x02_Female",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            87.63,
+            193.294
+          ]
+        },
+        {
+          "reference": "J6",
+          "value": "Conn_01x02_Female",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            132.588,
+            193.802
+          ]
+        },
+        {
+          "reference": "J8",
+          "value": "Conn_01x06_Female",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            261.874,
+            45.974
+          ]
+        },
+        {
+          "reference": "J9",
+          "value": "Conn_01x06_Female",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            287.02,
+            45.974
+          ]
+        },
+        {
+          "reference": "J9",
+          "value": "Conn_01x06_Female",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            287.02,
+            48.514
+          ]
+        },
+        {
+          "reference": "LED1",
+          "value": "POW_LED",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            101.219,
+            54.102
+          ]
+        },
+        {
+          "reference": "R13",
+          "value": "4.7k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            250.698,
+            168.402
+          ]
+        },
+        {
+          "reference": "R15",
+          "value": "1K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            240.792,
+            217.424
+          ]
+        },
+        {
+          "reference": "R16",
+          "value": "1K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            251.714,
+            217.424
+          ]
+        },
+        {
+          "reference": "R17",
+          "value": "1K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            261.366,
+            217.932
+          ]
+        },
+        {
+          "reference": "R18",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            32.512,
+            222.758
+          ]
+        },
+        {
+          "reference": "R19",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            77.724,
+            223.012
+          ]
+        },
+        {
+          "reference": "R20",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            122.682,
+            223.52
+          ]
+        },
+        {
+          "reference": "R21",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            166.37,
+            223.52
+          ]
+        },
+        {
+          "reference": "R5",
+          "value": "47.5k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            36.068,
+            122.428
+          ]
+        },
+        {
+          "reference": "Rprog1",
+          "value": "3.3K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            116.84,
+            52.578
+          ]
+        },
+        {
+          "reference": "SW1",
+          "value": "K3-1280S-F1 ",
+          "pin": "1",
+          "pin_name": "A",
+          "coord": [
+            232.41,
+            58.674
+          ]
+        },
+        {
+          "reference": "SW1",
+          "value": "K3-1280S-F1 ",
+          "pin": "4",
+          "pin_name": "4",
+          "coord": [
+            232.41,
+            61.214
+          ]
+        },
+        {
+          "reference": "T1",
+          "value": "SI2302DS-T1",
+          "pin": "2",
+          "pin_name": "S",
+          "coord": [
+            41.91,
+            218.948
+          ]
+        },
+        {
+          "reference": "T2",
+          "value": "SI2302DS-T1",
+          "pin": "2",
+          "pin_name": "S",
+          "coord": [
+            87.122,
+            219.202
+          ]
+        },
+        {
+          "reference": "T3",
+          "value": "SI2302DS-T1",
+          "pin": "2",
+          "pin_name": "S",
+          "coord": [
+            132.08,
+            219.71
+          ]
+        },
+        {
+          "reference": "T4",
+          "value": "SI2302DS-T1",
+          "pin": "2",
+          "pin_name": "S",
+          "coord": [
+            175.768,
+            219.71
+          ]
+        },
+        {
+          "reference": "U1",
+          "value": "100K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            55.88,
+            46.228
+          ]
+        },
+        {
+          "reference": "U2",
+          "value": "AO3401",
+          "pin": "3",
+          "pin_name": "D",
+          "coord": [
+            65.278,
+            22.352
+          ]
+        },
+        {
+          "reference": "U3",
+          "value": "MIC5219-3.3YM5",
+          "pin": "2",
+          "pin_name": "GND",
+          "coord": [
+            78.232,
+            48.006
+          ]
+        },
+        {
+          "reference": "U4",
+          "value": "100K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            194.31,
+            40.64
+          ]
+        },
+        {
+          "reference": "U5",
+          "value": "100K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            194.31,
+            58.166
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "29",
+          "pin_name": "GND",
+          "coord": [
+            62.484,
+            170.688
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "3",
+          "pin_name": "GND",
+          "coord": [
+            62.484,
+            170.688
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "1",
+          "pin_name": "GND",
+          "coord": [
+            165.1,
+            170.688
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "15",
+          "pin_name": "GND",
+          "coord": [
+            165.1,
+            170.688
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "38",
+          "pin_name": "GND",
+          "coord": [
+            165.1,
+            170.688
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "39",
+          "pin_name": "GND",
+          "coord": [
+            165.1,
+            170.688
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "1",
+          "pin_name": "CLKIN",
+          "coord": [
+            239.522,
+            126.492
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "11",
+          "pin_name": "FSYNC",
+          "coord": [
+            257.302,
+            156.972
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "18",
+          "pin_name": "GND",
+          "coord": [
+            270.002,
+            126.492
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ADC_BAT",
+      "labels": [
+        "ADC_BAT"
+      ],
+      "pins": [
+        {
+          "reference": "U4",
+          "value": "100K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            194.31,
+            48.26
+          ]
+        },
+        {
+          "reference": "U5",
+          "value": "100K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            194.31,
+            50.546
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "7",
+          "pin_name": "IO35",
+          "coord": [
+            180.34,
+            163.068
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C12.1~U9.10",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C12",
+          "value": "0.1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            254.762,
+            160.274
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "10",
+          "pin_name": "REGOUT",
+          "coord": [
+            254.762,
+            156.972
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C13.1~U9.20",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C13",
+          "value": "0.1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            270.256,
+            101.854
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "20",
+          "pin_name": "CPOUT",
+          "coord": [
+            259.842,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C15.2~D2.1~J2.1~T1.3",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C15",
+          "value": "1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            34.798,
+            201.422
+          ]
+        },
+        {
+          "reference": "D2",
+          "value": "1N4148W",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            29.972,
+            201.422
+          ]
+        },
+        {
+          "reference": "J2",
+          "value": "Conn_01x02_Female",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            42.418,
+            195.58
+          ]
+        },
+        {
+          "reference": "T1",
+          "value": "SI2302DS-T1",
+          "pin": "3",
+          "pin_name": "D",
+          "coord": [
+            41.91,
+            203.708
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C16.2~D3.1~J5.2~T2.3",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C16",
+          "value": "1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            80.01,
+            201.676
+          ]
+        },
+        {
+          "reference": "D3",
+          "value": "1N4148W",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            75.184,
+            201.676
+          ]
+        },
+        {
+          "reference": "J5",
+          "value": "Conn_01x02_Female",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            87.63,
+            195.834
+          ]
+        },
+        {
+          "reference": "T2",
+          "value": "SI2302DS-T1",
+          "pin": "3",
+          "pin_name": "D",
+          "coord": [
+            87.122,
+            203.962
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C17.2~D4.1~J6.1~T3.3",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C17",
+          "value": "1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            124.968,
+            202.184
+          ]
+        },
+        {
+          "reference": "D4",
+          "value": "1N4148W",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            120.142,
+            202.184
+          ]
+        },
+        {
+          "reference": "J6",
+          "value": "Conn_01x02_Female",
+          "pin": "1",
+          "pin_name": "Pin_1",
+          "coord": [
+            132.588,
+            196.342
+          ]
+        },
+        {
+          "reference": "T3",
+          "value": "SI2302DS-T1",
+          "pin": "3",
+          "pin_name": "D",
+          "coord": [
+            132.08,
+            204.47
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C18.2~D5.1~J4.2~T4.3",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C18",
+          "value": "1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            168.656,
+            202.184
+          ]
+        },
+        {
+          "reference": "D5",
+          "value": "1N4148W",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            163.83,
+            202.184
+          ]
+        },
+        {
+          "reference": "J4",
+          "value": "Conn_01x02_Female",
+          "pin": "2",
+          "pin_name": "Pin_2",
+          "coord": [
+            176.276,
+            196.342
+          ]
+        },
+        {
+          "reference": "T4",
+          "value": "SI2302DS-T1",
+          "pin": "3",
+          "pin_name": "D",
+          "coord": [
+            175.768,
+            204.47
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C2.1~U3.4",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C2",
+          "value": "470pF",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            86.106,
+            43.434
+          ]
+        },
+        {
+          "reference": "U3",
+          "value": "MIC5219-3.3YM5",
+          "pin": "4",
+          "pin_name": "BP",
+          "coord": [
+            85.852,
+            40.386
+          ]
+        }
+      ]
+    },
+    {
+      "name": "C8.2~R7.1~U6.6",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "C8",
+          "value": "1uf",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            64.262,
+            103.886
+          ]
+        },
+        {
+          "reference": "R7",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            56.896,
+            103.886
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "6",
+          "pin_name": "VDD",
+          "coord": [
+            62.484,
+            104.648
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D+",
+      "labels": [
+        "D+"
+      ],
+      "pins": [
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A6",
+          "pin_name": "D+",
+          "coord": [
+            52.324,
+            55.626
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B6",
+          "pin_name": "D+",
+          "coord": [
+            52.324,
+            58.166
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "4",
+          "pin_name": "D+",
+          "coord": [
+            49.784,
+            127.508
+          ]
+        }
+      ]
+    },
+    {
+      "name": "D-",
+      "labels": [
+        "D-"
+      ],
+      "pins": [
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A7",
+          "pin_name": "D-",
+          "coord": [
+            52.324,
+            50.546
+          ]
+        },
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B7",
+          "pin_name": "D-",
+          "coord": [
+            52.324,
+            53.086
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "5",
+          "pin_name": "D-",
+          "coord": [
+            49.784,
+            124.968
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DTR",
+      "labels": [
+        "DTR"
+      ],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "28",
+          "pin_name": "~{DTR}",
+          "coord": [
+            75.184,
+            122.428
+          ]
+        },
+        {
+          "reference": "U7",
+          "value": "DDC114TU-7-F",
+          "pin": "2",
+          "pin_name": "2",
+          "coord": [
+            25.654,
+            156.718
+          ]
+        },
+        {
+          "reference": "U7",
+          "value": "DDC114TU-7-F",
+          "pin": "4",
+          "pin_name": "4",
+          "coord": [
+            40.894,
+            160.528
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EN",
+      "labels": [
+        "EN"
+      ],
+      "pins": [
+        {
+          "reference": "C11",
+          "value": "0.1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            142.748,
+            105.41
+          ]
+        },
+        {
+          "reference": "R10",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            142.748,
+            104.394
+          ]
+        },
+        {
+          "reference": "U7",
+          "value": "DDC114TU-7-F",
+          "pin": "6",
+          "pin_name": "6",
+          "coord": [
+            40.894,
+            152.908
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "3",
+          "pin_name": "EN",
+          "coord": [
+            149.86,
+            104.648
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXI5",
+      "labels": [
+        "EXI5"
+      ],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "6",
+          "pin_name": "IO34",
+          "coord": [
+            180.34,
+            160.528
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXIO1",
+      "labels": [
+        "EXIO1"
+      ],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "16",
+          "pin_name": "IO13",
+          "coord": [
+            180.34,
+            122.428
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXIO2",
+      "labels": [
+        "EXIO2"
+      ],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "23",
+          "pin_name": "IO15",
+          "coord": [
+            180.34,
+            127.508
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXIO3",
+      "labels": [
+        "EXIO3"
+      ],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "24",
+          "pin_name": "IO2",
+          "coord": [
+            180.34,
+            109.728
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EXIO4",
+      "labels": [
+        "EXIO4"
+      ],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "31",
+          "pin_name": "IO19",
+          "coord": [
+            180.34,
+            137.668
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IC1.2~Rprog1.1",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "2",
+          "pin_name": "PROG",
+          "coord": [
+            120.65,
+            41.148
+          ]
+        },
+        {
+          "reference": "Rprog1",
+          "value": "3.3K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            116.84,
+            44.958
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IC1.6~R4.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "6",
+          "pin_name": "~{STDBY}",
+          "coord": [
+            151.13,
+            43.688
+          ]
+        },
+        {
+          "reference": "R4",
+          "value": "1.3K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            152.4,
+            43.688
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IC1.7~R3.1",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "7",
+          "pin_name": "~{CHRG}",
+          "coord": [
+            151.13,
+            41.148
+          ]
+        },
+        {
+          "reference": "R3",
+          "value": "1.3K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            152.4,
+            41.148
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IO0",
+      "labels": [
+        "IO0"
+      ],
+      "pins": [
+        {
+          "reference": "R11",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            182.118,
+            104.394
+          ]
+        },
+        {
+          "reference": "U7",
+          "value": "DDC114TU-7-F",
+          "pin": "3",
+          "pin_name": "3",
+          "coord": [
+            25.654,
+            160.528
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "25",
+          "pin_name": "IO0",
+          "coord": [
+            180.34,
+            104.648
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J1.A5",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A5",
+          "pin_name": "CC1",
+          "coord": [
+            52.324,
+            42.926
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J1.A8",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "A8",
+          "pin_name": "SBU1",
+          "coord": [
+            52.324,
+            65.786
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J1.B5",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B5",
+          "pin_name": "CC2",
+          "coord": [
+            52.324,
+            45.466
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J1.B8",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "J1",
+          "value": "USB_C_Receptacle_USB2.0",
+          "pin": "B8",
+          "pin_name": "SBU2",
+          "coord": [
+            52.324,
+            68.326
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LDO_EN",
+      "labels": [
+        "LDO_EN"
+      ],
+      "pins": [
+        {
+          "reference": "SW1",
+          "value": "K3-1280S-F1 ",
+          "pin": "2",
+          "pin_name": "B",
+          "coord": [
+            222.25,
+            56.134
+          ]
+        },
+        {
+          "reference": "U3",
+          "value": "MIC5219-3.3YM5",
+          "pin": "3",
+          "pin_name": "EN",
+          "coord": [
+            70.612,
+            40.386
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LDO_H",
+      "labels": [
+        "LDO_H"
+      ],
+      "pins": [
+        {
+          "reference": "R2",
+          "value": "100K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            233.426,
+            48.514
+          ]
+        },
+        {
+          "reference": "SW1",
+          "value": "K3-1280S-F1 ",
+          "pin": "3",
+          "pin_name": "C",
+          "coord": [
+            232.41,
+            53.594
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED1.1~R1.1",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "LED1",
+          "value": "POW_LED",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            101.219,
+            46.482
+          ]
+        },
+        {
+          "reference": "R1",
+          "value": "470R",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            101.219,
+            45.72
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED2.1~R3.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "LED2",
+          "value": "CHG",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            161.544,
+            41.148
+          ]
+        },
+        {
+          "reference": "R3",
+          "value": "1.3K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            160.02,
+            41.148
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED3.1~R4.1",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "LED3",
+          "value": "CHG",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            161.544,
+            43.688
+          ]
+        },
+        {
+          "reference": "R4",
+          "value": "1.3K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            160.02,
+            43.688
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED4.2~R15.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "LED4",
+          "value": "LED",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            240.792,
+            208.788
+          ]
+        },
+        {
+          "reference": "R15",
+          "value": "1K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            240.792,
+            209.804
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED5.2~R16.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "LED5",
+          "value": "LED",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            251.714,
+            208.788
+          ]
+        },
+        {
+          "reference": "R16",
+          "value": "1K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            251.714,
+            209.804
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED6.2~R17.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "LED6",
+          "value": "LED",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            261.366,
+            209.296
+          ]
+        },
+        {
+          "reference": "R17",
+          "value": "1K",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            261.366,
+            210.312
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED_1",
+      "labels": [
+        "LED_1"
+      ],
+      "pins": [
+        {
+          "reference": "LED4",
+          "value": "LED",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            240.792,
+            201.168
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "37",
+          "pin_name": "IO23",
+          "coord": [
+            180.34,
+            145.288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED_2",
+      "labels": [
+        "LED_2"
+      ],
+      "pins": [
+        {
+          "reference": "LED5",
+          "value": "LED",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            251.714,
+            201.168
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "29",
+          "pin_name": "IO5",
+          "coord": [
+            180.34,
+            117.348
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LED_3",
+      "labels": [
+        "LED_3"
+      ],
+      "pins": [
+        {
+          "reference": "LED6",
+          "value": "LED",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            261.366,
+            201.676
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "30",
+          "pin_name": "IO18",
+          "coord": [
+            180.34,
+            135.128
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOT_1",
+      "labels": [
+        "MOT_1"
+      ],
+      "pins": [
+        {
+          "reference": "R18",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            32.512,
+            215.138
+          ]
+        },
+        {
+          "reference": "T1",
+          "value": "SI2302DS-T1",
+          "pin": "1",
+          "pin_name": "G",
+          "coord": [
+            34.29,
+            213.868
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "26",
+          "pin_name": "IO4",
+          "coord": [
+            180.34,
+            114.808
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOT_2",
+      "labels": [
+        "MOT_2"
+      ],
+      "pins": [
+        {
+          "reference": "R19",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            77.724,
+            215.392
+          ]
+        },
+        {
+          "reference": "T2",
+          "value": "SI2302DS-T1",
+          "pin": "1",
+          "pin_name": "G",
+          "coord": [
+            79.502,
+            214.122
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "9",
+          "pin_name": "IO33",
+          "coord": [
+            180.34,
+            157.988
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOT_3",
+      "labels": [
+        "MOT_3"
+      ],
+      "pins": [
+        {
+          "reference": "R20",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            122.682,
+            215.9
+          ]
+        },
+        {
+          "reference": "T3",
+          "value": "SI2302DS-T1",
+          "pin": "1",
+          "pin_name": "G",
+          "coord": [
+            124.46,
+            214.63
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "8",
+          "pin_name": "IO32",
+          "coord": [
+            180.34,
+            155.448
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOT_4",
+      "labels": [
+        "MOT_4"
+      ],
+      "pins": [
+        {
+          "reference": "R21",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            166.37,
+            215.9
+          ]
+        },
+        {
+          "reference": "T4",
+          "value": "SI2302DS-T1",
+          "pin": "1",
+          "pin_name": "G",
+          "coord": [
+            168.148,
+            214.63
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "10",
+          "pin_name": "IO25",
+          "coord": [
+            180.34,
+            147.828
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R13.2~U9.9",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "R13",
+          "value": "4.7k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            250.698,
+            160.782
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "9",
+          "pin_name": "AD0",
+          "coord": [
+            252.222,
+            156.972
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R5.1~R6.1~U6.8",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "R5",
+          "value": "47.5k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            43.688,
+            122.428
+          ]
+        },
+        {
+          "reference": "R6",
+          "value": "22.1k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            45.72,
+            120.65
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "8",
+          "pin_name": "VBUS",
+          "coord": [
+            49.784,
+            122.428
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R7.2~U6.9",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "R7",
+          "value": "10k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            49.276,
+            103.886
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "9",
+          "pin_name": "~{RST}",
+          "coord": [
+            49.784,
+            109.728
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R8.2~U6.26",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "R8",
+          "value": "1k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            79.756,
+            109.728
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "26",
+          "pin_name": "TXD",
+          "coord": [
+            75.184,
+            109.728
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R9.2~U6.25",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "R9",
+          "value": "1k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            79.756,
+            112.268
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "25",
+          "pin_name": "RXD",
+          "coord": [
+            75.184,
+            112.268
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RTS",
+      "labels": [
+        "RTS"
+      ],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "24",
+          "pin_name": "~{RTS}",
+          "coord": [
+            75.184,
+            114.808
+          ]
+        },
+        {
+          "reference": "U7",
+          "value": "DDC114TU-7-F",
+          "pin": "1",
+          "pin_name": "1",
+          "coord": [
+            25.654,
+            152.908
+          ]
+        },
+        {
+          "reference": "U7",
+          "value": "DDC114TU-7-F",
+          "pin": "5",
+          "pin_name": "5",
+          "coord": [
+            40.894,
+            156.718
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RX",
+      "labels": [
+        "RX"
+      ],
+      "pins": [
+        {
+          "reference": "R8",
+          "value": "1k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            87.376,
+            109.728
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "34",
+          "pin_name": "RXD0/IO3",
+          "coord": [
+            180.34,
+            112.268
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RXD2",
+      "labels": [
+        "RXD2"
+      ],
+      "pins": [
+        {
+          "reference": "J8",
+          "value": "Conn_01x06_Female",
+          "pin": "3",
+          "pin_name": "Pin_3",
+          "coord": [
+            261.874,
+            51.054
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "27",
+          "pin_name": "IO16",
+          "coord": [
+            180.34,
+            130.048
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SCL",
+      "labels": [
+        "SCL"
+      ],
+      "pins": [
+        {
+          "reference": "J8",
+          "value": "Conn_01x06_Female",
+          "pin": "6",
+          "pin_name": "Pin_6",
+          "coord": [
+            261.874,
+            58.674
+          ]
+        },
+        {
+          "reference": "R14",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            252.222,
+            102.87
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "36",
+          "pin_name": "IO22",
+          "coord": [
+            180.34,
+            142.748
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "23",
+          "pin_name": "SCL",
+          "coord": [
+            252.222,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SDA",
+      "labels": [
+        "SDA"
+      ],
+      "pins": [
+        {
+          "reference": "J8",
+          "value": "Conn_01x06_Female",
+          "pin": "5",
+          "pin_name": "Pin_5",
+          "coord": [
+            261.874,
+            56.134
+          ]
+        },
+        {
+          "reference": "R12",
+          "value": "10k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            249.682,
+            102.87
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "33",
+          "pin_name": "IO21",
+          "coord": [
+            180.34,
+            140.208
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "24",
+          "pin_name": "SDA",
+          "coord": [
+            249.682,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV_1",
+      "labels": [
+        "SRV_1"
+      ],
+      "pins": [
+        {
+          "reference": "J9",
+          "value": "Conn_01x06_Female",
+          "pin": "3",
+          "pin_name": "Pin_3",
+          "coord": [
+            287.02,
+            51.054
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "14",
+          "pin_name": "IO12",
+          "coord": [
+            180.34,
+            119.888
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV_2",
+      "labels": [
+        "SRV_2"
+      ],
+      "pins": [
+        {
+          "reference": "J9",
+          "value": "Conn_01x06_Female",
+          "pin": "4",
+          "pin_name": "Pin_4",
+          "coord": [
+            287.02,
+            53.594
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "13",
+          "pin_name": "IO14",
+          "coord": [
+            180.34,
+            124.968
+          ]
+        },
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "12",
+          "pin_name": "INT",
+          "coord": [
+            259.842,
+            156.972
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV_3",
+      "labels": [
+        "SRV_3"
+      ],
+      "pins": [
+        {
+          "reference": "J9",
+          "value": "Conn_01x06_Female",
+          "pin": "5",
+          "pin_name": "Pin_5",
+          "coord": [
+            287.02,
+            56.134
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "12",
+          "pin_name": "IO27",
+          "coord": [
+            180.34,
+            152.908
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SRV_4",
+      "labels": [
+        "SRV_4"
+      ],
+      "pins": [
+        {
+          "reference": "J9",
+          "value": "Conn_01x06_Female",
+          "pin": "6",
+          "pin_name": "Pin_6",
+          "coord": [
+            287.02,
+            58.674
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "11",
+          "pin_name": "IO26",
+          "coord": [
+            180.34,
+            150.368
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TX",
+      "labels": [
+        "TX"
+      ],
+      "pins": [
+        {
+          "reference": "R9",
+          "value": "1k",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            87.376,
+            112.268
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "35",
+          "pin_name": "TXD0/IO1",
+          "coord": [
+            180.34,
+            107.188
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TXD2",
+      "labels": [
+        "TXD2"
+      ],
+      "pins": [
+        {
+          "reference": "J8",
+          "value": "Conn_01x06_Female",
+          "pin": "4",
+          "pin_name": "Pin_4",
+          "coord": [
+            261.874,
+            53.594
+          ]
+        },
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "28",
+          "pin_name": "IO17",
+          "coord": [
+            180.34,
+            132.588
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.1",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "1",
+          "pin_name": "~{DCD}",
+          "coord": [
+            75.184,
+            124.968
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.10",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "10",
+          "pin_name": "NC",
+          "coord": [
+            52.324,
+            165.608
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.11",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "11",
+          "pin_name": "~{SUSPEND}",
+          "coord": [
+            75.184,
+            135.128
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.12",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "12",
+          "pin_name": "SUSPEND",
+          "coord": [
+            75.184,
+            132.588
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.13",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "13",
+          "pin_name": "CHREN",
+          "coord": [
+            75.184,
+            160.528
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.14",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "14",
+          "pin_name": "CHR1",
+          "coord": [
+            75.184,
+            165.608
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.15",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "15",
+          "pin_name": "CHR0",
+          "coord": [
+            75.184,
+            163.068
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.16",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "16",
+          "pin_name": "~{WAKEUP}/GPIO.3",
+          "coord": [
+            75.184,
+            147.828
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.17",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "17",
+          "pin_name": "RS485/GPIO.2",
+          "coord": [
+            75.184,
+            145.288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.18",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "18",
+          "pin_name": "~{RXT}/GPIO.1",
+          "coord": [
+            75.184,
+            142.748
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.19",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "19",
+          "pin_name": "~{TXT}/GPIO.0",
+          "coord": [
+            75.184,
+            140.208
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "2",
+          "pin_name": "~{RI}/CLK",
+          "coord": [
+            75.184,
+            127.508
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.20",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "20",
+          "pin_name": "GPIO.6",
+          "coord": [
+            75.184,
+            155.448
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.21",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "21",
+          "pin_name": "GPIO.5",
+          "coord": [
+            75.184,
+            152.908
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.22",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "22",
+          "pin_name": "GPIO.4",
+          "coord": [
+            75.184,
+            150.368
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.23",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "23",
+          "pin_name": "~{CTS}",
+          "coord": [
+            75.184,
+            117.348
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U6.27",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "27",
+          "pin_name": "~{DSR}",
+          "coord": [
+            75.184,
+            119.888
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.17",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "17",
+          "pin_name": "SHD/SD2",
+          "coord": [
+            149.86,
+            140.208
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.18",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "18",
+          "pin_name": "SWP/SD3",
+          "coord": [
+            149.86,
+            142.748
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.19",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "19",
+          "pin_name": "SCS/CMD",
+          "coord": [
+            149.86,
+            147.828
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.20",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "20",
+          "pin_name": "SCK/CLK",
+          "coord": [
+            149.86,
+            145.288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.21",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "21",
+          "pin_name": "SDO/SD0",
+          "coord": [
+            149.86,
+            135.128
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.22",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "22",
+          "pin_name": "SDI/SD1",
+          "coord": [
+            149.86,
+            137.668
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.32",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "32",
+          "pin_name": "NC",
+          "coord": [
+            152.4,
+            163.068
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.4",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "4",
+          "pin_name": "SENSOR_VP",
+          "coord": [
+            149.86,
+            109.728
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U8.5",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U8",
+          "value": "ESP32-WROOM-32",
+          "pin": "5",
+          "pin_name": "SENSOR_VN",
+          "coord": [
+            149.86,
+            112.268
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.14",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "14",
+          "pin_name": "NC_5",
+          "coord": [
+            270.002,
+            136.652
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.15",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "15",
+          "pin_name": "NC_6",
+          "coord": [
+            270.002,
+            134.112
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.16",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "16",
+          "pin_name": "NC_7",
+          "coord": [
+            270.002,
+            131.572
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.17",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "17",
+          "pin_name": "NC_8",
+          "coord": [
+            270.002,
+            129.032
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.19",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "19",
+          "pin_name": "RESV_1",
+          "coord": [
+            262.382,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.2",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "2",
+          "pin_name": "NC_1",
+          "coord": [
+            239.522,
+            129.032
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.21",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "21",
+          "pin_name": "RESV_2",
+          "coord": [
+            257.302,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.22",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "22",
+          "pin_name": "RESV_3",
+          "coord": [
+            254.762,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.25",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "25",
+          "pin_name": "EP",
+          "coord": [
+            247.142,
+            108.712
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.3",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "3",
+          "pin_name": "NC_2",
+          "coord": [
+            239.522,
+            131.572
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.4",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "4",
+          "pin_name": "NC_3",
+          "coord": [
+            239.522,
+            134.112
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.5",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "5",
+          "pin_name": "NC_4",
+          "coord": [
+            239.522,
+            136.652
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.6",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "6",
+          "pin_name": "AUX_DA",
+          "coord": [
+            239.522,
+            139.192
+          ]
+        }
+      ]
+    },
+    {
+      "name": "U9.7",
+      "labels": [],
+      "pins": [
+        {
+          "reference": "U9",
+          "value": "MPU-6050",
+          "pin": "7",
+          "pin_name": "AUX_CL",
+          "coord": [
+            247.142,
+            156.972
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VBUS",
+      "labels": [
+        "VBUS"
+      ],
+      "pins": [
+        {
+          "reference": "C1",
+          "value": "10u",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            65.278,
+            39.116
+          ]
+        },
+        {
+          "reference": "C6",
+          "value": "0.1uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            26.416,
+            104.394
+          ]
+        },
+        {
+          "reference": "C7",
+          "value": "10uf",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            37.592,
+            104.394
+          ]
+        },
+        {
+          "reference": "D1",
+          "value": "SS34",
+          "pin": "1",
+          "pin_name": "K",
+          "coord": [
+            64.516,
+            37.846
+          ]
+        },
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "4",
+          "pin_name": "VCC",
+          "coord": [
+            120.65,
+            46.228
+          ]
+        },
+        {
+          "reference": "IC1",
+          "value": "TP4056",
+          "pin": "8",
+          "pin_name": "CE",
+          "coord": [
+            151.13,
+            38.608
+          ]
+        },
+        {
+          "reference": "LED2",
+          "value": "CHG",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            169.164,
+            41.148
+          ]
+        },
+        {
+          "reference": "LED3",
+          "value": "CHG",
+          "pin": "2",
+          "pin_name": "A",
+          "coord": [
+            169.164,
+            43.688
+          ]
+        },
+        {
+          "reference": "R2",
+          "value": "100K",
+          "pin": "1",
+          "pin_name": "~",
+          "coord": [
+            233.426,
+            40.894
+          ]
+        },
+        {
+          "reference": "R6",
+          "value": "22.1k",
+          "pin": "2",
+          "pin_name": "~",
+          "coord": [
+            45.72,
+            113.03
+          ]
+        },
+        {
+          "reference": "U2",
+          "value": "AO3401",
+          "pin": "2",
+          "pin_name": "S",
+          "coord": [
+            65.278,
+            32.512
+          ]
+        },
+        {
+          "reference": "U3",
+          "value": "MIC5219-3.3YM5",
+          "pin": "1",
+          "pin_name": "IN",
+          "coord": [
+            70.612,
+            37.846
+          ]
+        },
+        {
+          "reference": "U6",
+          "value": "CP2102N-Axx-xQFN28",
+          "pin": "7",
+          "pin_name": "VREGIN",
+          "coord": [
+            59.944,
+            104.648
+          ]
+        }
+      ]
+    }
+  ]
+}
