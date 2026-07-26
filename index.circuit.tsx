@@ -1,7 +1,26 @@
+import { ChargerSection } from "./sections/ChargerSection"
+import { ControllerSection } from "./sections/ControllerSection"
+import { DebugLedsSection } from "./sections/DebugLedsSection"
+import { ImuExpansionSection } from "./sections/ImuExpansionSection"
+import { MotorDriversSection } from "./sections/MotorDriversSection"
+import { PowerSection } from "./sections/PowerSection"
+import { UsbUartSection } from "./sections/UsbUartSection"
+
 export default () => (
-  <board>
-    <resistor resistance="1k" footprint="0402" name="R1" />
-    <capacitor capacitance="1000pF" footprint="0402" name="C1" />
-    <trace from=".R1 > .pin1" to=".C1 > .pin1" />
+  <board
+    width="110mm"
+    height="80mm"
+    routingDisabled
+    schAutoLayoutEnabled
+    schTraceAutoLabelEnabled
+    schMaxTraceDistance="8mm"
+  >
+    <PowerSection />
+    <ChargerSection />
+    <UsbUartSection />
+    <ControllerSection />
+    <ImuExpansionSection />
+    <MotorDriversSection />
+    <DebugLedsSection />
   </board>
 )
