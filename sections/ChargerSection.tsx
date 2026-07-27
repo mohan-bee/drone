@@ -13,7 +13,6 @@ export const ChargerSection = () => (
     <resistor name="R4" resistance="1.3k" footprint={fp0603} schSectionName={section} />
     <led name="LED2" color="red" footprint={fp0603} schSectionName={section} />
     <led name="LED3" color="green" footprint={fp0603} schSectionName={section} />
-    <capacitor name="C4" capacitance="10uF" footprint={fp0603} schSectionName={section} />
     <capacitor name="C5" capacitance="10uF" footprint={fp0603} schSectionName={section} />
     <B2B_PH_SM4_TBT_LF__SN_ name="J3" schSectionName={section} symbol={undefined} schWidth="1.2mm" schHeight="0.8mm" />
     <resistor name="U4" resistance="100k" footprint={fp0603} schSectionName={section} />
@@ -24,7 +23,6 @@ export const ChargerSection = () => (
     <trace from=".IC1 > .PROG" to=".RPROG1 > .pin1" /><trace from=".RPROG1 > .pin2" to="net.GND" />
     <trace from="net.VBUS" to=".LED2 > .anode" /><trace from=".LED2 > .cathode" to=".R3 > .pin2" /><trace from=".R3 > .pin1" to=".IC1 > .CHRG" />
     <trace from="net.VBUS" to=".LED3 > .anode" /><trace from=".LED3 > .cathode" to=".R4 > .pin1" /><trace from=".R4 > .pin2" to=".IC1 > .STDBY" />
-    <trace from=".C4 > .pin1" to="net.V3V3" /><trace from=".C4 > .pin2" to="net.GND" />
     <trace from=".C5 > .pin1" to="net.BATT" /><trace from=".C5 > .pin2" to="net.GND" />
     <trace from=".J3 > .pin1" to="net.BATT" /><trace from=".J3 > .pin2" to="net.GND" />
     <trace from=".U4 > .pin1" to="net.BATT" /><trace from=".U4 > .pin2" to="net.ADC_BAT" />
