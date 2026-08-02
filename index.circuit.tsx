@@ -1,3 +1,7 @@
+import {
+  droneBoardCutouts,
+  droneBoardOutline,
+} from "./board/DroneFrameGeometry"
 import { ChargerSection } from "./sections/ChargerSection"
 import { ControllerSection } from "./sections/ControllerSection"
 import { DebugLedsSection } from "./sections/DebugLedsSection"
@@ -9,13 +13,20 @@ import { UsbUartSection } from "./sections/UsbUartSection"
 
 export default () => (
   <board
-    width="110mm"
-    height="80mm"
+    outline={droneBoardOutline}
     routingDisabled
     schAutoLayoutEnabled
     schTraceAutoLabelEnabled
     schMaxTraceDistance="8mm"
   >
+    {droneBoardCutouts.map((points, index) => (
+      <cutout
+        key={`drone-frame-cutout-${index + 1}`}
+        name={`CUTOUT${index + 1}`}
+        shape="polygon"
+        points={points}
+      />
+    ))}
     <PowerSection />
     <OnOffSection />
     <ChargerSection />
