@@ -16,7 +16,7 @@ export const ImuExpansionSection = () => (
     <connector name="J8" footprint="pinrow6_p2.54" pinLabels={{ pin1: ["GND"], pin2: ["V3V3"], pin3: ["RXD2"], pin4: ["TXD2"], pin5: ["SDA"], pin6: ["SCL"] }} schSectionName={section} />
     <connector name="J9" footprint="pinrow6_p2.54" pinLabels={{ pin1: ["GND"], pin2: ["BATT"], pin3: ["SRV1"], pin4: ["SRV2"], pin5: ["SRV3"], pin6: ["SRV4"] }} schSectionName={section} />
     <trace from=".U9 > .VDD" to="net.V3V3" /><trace from=".U9 > .VLOGIC" to="net.V3V3" />
-    <trace from=".U9 > .GND" to="net.GND" /><trace from=".U9 > .EP" to="net.GND" /><trace from=".U9 > .CLKIN" to="net.GND" /><trace from=".U9 > .FSYNC" to="net.GND" />
+    <trace from=".U9 > .GND" to="net.GND" /><trace from=".U9 > .CLKIN" to="net.GND" /><trace from=".U9 > .FSYNC" to="net.GND" />
     <trace from=".U9 > .SDA" to="net.SDA" /><trace from=".U9 > .SCL" to="net.SCL" /><trace from=".U9 > .INT" to="net.SRV_2" />
     <trace from=".U9 > .REGOUT" to=".C12 > .pin1" /><trace from=".C12 > .pin2" to="net.GND" />
     <trace from=".U9 > .CPOUT" to=".C13 > .pin1" /><trace from=".C13 > .pin2" to="net.GND" />
