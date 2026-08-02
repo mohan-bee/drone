@@ -3,6 +3,7 @@ import { ControllerSection } from "./sections/ControllerSection"
 import { DebugLedsSection } from "./sections/DebugLedsSection"
 import { ImuExpansionSection } from "./sections/ImuExpansionSection"
 import { MotorDriversSection } from "./sections/MotorDriversSection"
+import { OnOffSection } from "./sections/OnOffSection"
 import { PowerSection } from "./sections/PowerSection"
 import { UsbUartSection } from "./sections/UsbUartSection"
 
@@ -16,6 +17,7 @@ export default () => (
     schMaxTraceDistance="8mm"
   >
     <PowerSection />
+    <OnOffSection />
     <ChargerSection />
     <UsbUartSection />
     <ControllerSection />
