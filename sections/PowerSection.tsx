@@ -1,4 +1,3 @@
-import { K3_1280S_F1 } from "../imports/K3_1280S_F1"
 import { MIC5219_3_3YM5_TR } from "../imports/MIC5219_3_3YM5_TR"
 import { SS34 } from "../imports/SS34"
 
@@ -33,9 +32,6 @@ export const PowerSection = () => (
     <capacitor name="C4" capacitance="10uF" footprint={fp0603} schSectionName={section} />
     <led name="LED1" color="red" footprint={fp0603} schSectionName={section} />
     <resistor name="R1" resistance="470" footprint={fp0603} schSectionName={section} />
-    <K3_1280S_F1 name="SW1" schSectionName={section} pcbX="30mm" pcbY="-26mm" />
-    <resistor name="R2" resistance="100k" footprint={fp0603} schSectionName={section} />
-
     <trace from=".J1 > .VBUS1" to="net.V5" /><trace from=".J1 > .VBUS2" to="net.V5" />
     <trace from=".J1 > .GND1" to="net.GND" /><trace from=".J1 > .GND2" to="net.GND" />
     <trace from=".J1 > .SHELL1" to="net.GND" /><trace from=".J1 > .SHELL2" to="net.GND" />
@@ -52,11 +48,8 @@ export const PowerSection = () => (
     <trace from=".C2 > .pin2" to="net.GND" />
     <trace from=".C3 > .pin1" to="net.V3V3" /><trace from=".C3 > .pin2" to="net.GND" />
     <trace from=".C4 > .pin1" to="net.V3V3" /><trace from=".C4 > .pin2" to="net.GND" />
-    <trace from="net.V3V3" to=".R1 > .pin2" /><trace from=".R1 > .pin1" to=".LED1 > .cathode" />
-    <trace from=".LED1 > .anode" to="net.GND" />
-    <trace from="net.VBUS" to=".R2 > .pin1" /><trace from=".R2 > .pin2" to="net.LDO_H" />
-    <trace from=".SW1 > .pin1" to="net.GND" /><trace from=".SW1 > .pin2" to="net.LDO_EN" />
-    <trace from=".SW1 > .pin3" to="net.LDO_H" />
+    <trace from="net.V3V3" to=".R1 > .pin1" /><trace from=".R1 > .pin2" to=".LED1 > .anode" />
+    <trace from=".LED1 > .cathode" to="net.GND" />
   </>
 )
 

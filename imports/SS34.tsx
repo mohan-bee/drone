@@ -1,8 +1,8 @@
 import type { DiodeProps } from "@tscircuit/props"
 
 const pinLabels = {
-  pin1: ["cathode","neg"],
-  pin2: ["anode","pos"]
+  pin1: ["anode","pos"],
+  pin2: ["cathode","neg"]
 } as const
 
 export const SS34 = (props: DiodeProps) => {
