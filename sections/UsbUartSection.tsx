@@ -25,8 +25,8 @@ export const UsbUartSection = () => (
     <trace from=".C6 > .pin1" to="net.VBUS" /><trace from=".C6 > .pin2" to="net.GND" />
     <trace from=".C7 > .pin1" to="net.VBUS" /><trace from=".C7 > .pin2" to="net.GND" />
     <trace from=".U6 > .VDD" to=".C8 > .pin2" /><trace from=".C8 > .pin1" to="net.GND" />
-    <trace from=".R5 > .pin2" to="net.VBUS" /><trace from=".R5 > .pin1" to=".R6 > .pin1" />
-    <trace from=".R6 > .pin2" to="net.GND" /><trace from=".R5 > .pin1" to=".U6 > .VBUS" />
+    <trace from=".R6 > .pin2" to="net.VBUS" /><trace from=".R5 > .pin1" to=".R6 > .pin1" />
+    <trace from=".R5 > .pin2" to="net.GND" /><trace from=".R5 > .pin1" to=".U6 > .VBUS" />
     <trace from=".R7 > .pin1" to=".U6 > .VDD" /><trace from=".R7 > .pin2" to=".U6 > .RSTb" />
     <trace from=".U7 > .E1" to="net.RTS" /><trace from=".U7 > .B1" to="net.DTR" />
     <trace from=".U7 > .C2" to="net.IO0" /><trace from=".U7 > .C1" to="net.EN" />
