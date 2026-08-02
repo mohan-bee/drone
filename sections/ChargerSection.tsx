@@ -8,11 +8,25 @@ export const ChargerSection = () => (
   <>
     <schematicsection name={section} />
     <TP4056_42_ESOP8 name="IC1" schSectionName={section} />
-    <resistor name="RPROG1" resistance="3.3k" footprint={fp0603} schSectionName={section} />
+    <resistor name="Rprog1" resistance="3.3k" footprint={fp0603} schSectionName={section} />
     <resistor name="R3" resistance="1.3k" footprint={fp0603} schSectionName={section} />
     <resistor name="R4" resistance="1.3k" footprint={fp0603} schSectionName={section} />
-    <led name="LED2" color="red" footprint={fp0603} schSectionName={section} />
-    <led name="LED3" color="green" footprint={fp0603} schSectionName={section} />
+    <diode
+      name="LED2"
+      footprint={fp0603}
+      symbolName="led_right"
+      displayName="CHG (red)"
+      pinLabels={{ pin1: ["cathode", "neg"], pin2: ["anode", "pos"] }}
+      schSectionName={section}
+    />
+    <diode
+      name="LED3"
+      footprint={fp0603}
+      symbolName="led_right"
+      displayName="CHG (green)"
+      pinLabels={{ pin1: ["cathode", "neg"], pin2: ["anode", "pos"] }}
+      schSectionName={section}
+    />
     <capacitor name="C5" capacitance="10uF" footprint={fp0603} schSectionName={section} />
     <B2B_PH_SM4_TBT_LF__SN_ name="J3" schSectionName={section} symbol={undefined} schWidth="1.2mm" schHeight="0.8mm" />
     <resistor name="U4" resistance="100k" footprint={fp0603} schSectionName={section} />
@@ -20,9 +34,9 @@ export const ChargerSection = () => (
     <trace from=".IC1 > .VCC" to="net.VBUS" /><trace from=".IC1 > .CE" to="net.VBUS" />
     <trace from=".IC1 > .BAT" to="net.BATT" /><trace from=".IC1 > .GND" to="net.GND" />
     <trace from=".IC1 > .EP" to="net.GND" /><trace from=".IC1 > .TEMP" to="net.GND" />
-    <trace from=".IC1 > .PROG" to=".RPROG1 > .pin1" /><trace from=".RPROG1 > .pin2" to="net.GND" />
-    <trace from="net.VBUS" to=".LED2 > .anode" /><trace from=".LED2 > .cathode" to=".R3 > .pin2" /><trace from=".R3 > .pin1" to=".IC1 > .CHRG" />
-    <trace from="net.VBUS" to=".LED3 > .anode" /><trace from=".LED3 > .cathode" to=".R4 > .pin1" /><trace from=".R4 > .pin2" to=".IC1 > .STDBY" />
+    <trace from=".IC1 > .PROG" to=".Rprog1 > .pin1" /><trace from=".Rprog1 > .pin2" to="net.GND" />
+    <trace from="net.VBUS" to=".LED2 > .pin2" /><trace from=".LED2 > .pin1" to=".R3 > .pin2" /><trace from=".R3 > .pin1" to=".IC1 > .CHRG" />
+    <trace from="net.VBUS" to=".LED3 > .pin2" /><trace from=".LED3 > .pin1" to=".R4 > .pin1" /><trace from=".R4 > .pin2" to=".IC1 > .STDBY" />
     <trace from=".C5 > .pin1" to="net.BATT" /><trace from=".C5 > .pin2" to="net.GND" />
     <trace from=".J3 > .pin1" to="net.BATT" /><trace from=".J3 > .pin2" to="net.GND" />
     <trace from=".U4 > .pin1" to="net.BATT" /><trace from=".U4 > .pin2" to="net.ADC_BAT" />

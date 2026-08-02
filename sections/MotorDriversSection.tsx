@@ -17,7 +17,7 @@ const Motor = ({ n }: { n: 1 | 2 | 3 | 4 }) => {
   const battPin = n === 1 || n === 3 ? 2 : 1
   const motorPin = battPin === 1 ? 2 : 1
   return (
-    <group name={`motor_driver_${n}`} schAutoLayoutEnabled>
+    <>
       <mosfet
         name={`T${n}`}
         channelType="n"
@@ -40,7 +40,7 @@ const Motor = ({ n }: { n: 1 | 2 | 3 | 4 }) => {
       <trace from={`.D${n + 1} > .cathode`} to="net.BATT" /><trace from={`.D${n + 1} > .anode`} to={`net.MOTOR_${n}_NEG`} />
       <trace from={`.C${14 + n} > .pin1`} to="net.BATT" /><trace from={`.C${14 + n} > .pin2`} to={`net.MOTOR_${n}_NEG`} />
       <trace from={`.${connector} > .pin${battPin}`} to="net.BATT" /><trace from={`.${connector} > .pin${motorPin}`} to={`net.MOTOR_${n}_NEG`} />
-    </group>
+    </>
   )
 }
 
