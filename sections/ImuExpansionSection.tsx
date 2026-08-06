@@ -1,3 +1,4 @@
+import { pcbPlacement } from "../board/PcbPlacement"
 import { MPU_6050 } from "../imports/MPU_6050"
 
 const fp0603 = "0603"
@@ -6,15 +7,15 @@ const section = "IMU & Expansion"
 export const ImuExpansionSection = () => (
   <>
     <schematicsection name={section} />
-    <MPU_6050 name="U9" schSectionName={section} />
-    <capacitor name="C12" capacitance="100nF" footprint={fp0603} schSectionName={section} />
-    <capacitor name="C13" capacitance="100nF" footprint={fp0603} schSectionName={section} />
-    <capacitor name="C14" capacitance="10uF" footprint={fp0603} schSectionName={section} />
-    <resistor name="R12" resistance="10k" footprint={fp0603} schSectionName={section} />
-    <resistor name="R13" resistance="4.7k" footprint={fp0603} schSectionName={section} />
-    <resistor name="R14" resistance="10k" footprint={fp0603} schSectionName={section} />
-    <connector name="J8" footprint="pinrow6_p2.54" pinLabels={{ pin1: ["GND"], pin2: ["V3V3"], pin3: ["RXD2"], pin4: ["TXD2"], pin5: ["SDA"], pin6: ["SCL"] }} schSectionName={section} />
-    <connector name="J9" footprint="pinrow6_p2.54" pinLabels={{ pin1: ["GND"], pin2: ["BATT"], pin3: ["SRV1"], pin4: ["SRV2"], pin5: ["SRV3"], pin6: ["SRV4"] }} schSectionName={section} />
+    <MPU_6050 name="U9" schSectionName={section} {...pcbPlacement("U9")} />
+    <capacitor name="C12" capacitance="100nF" footprint={fp0603} schSectionName={section} {...pcbPlacement("C12")} />
+    <capacitor name="C13" capacitance="100nF" footprint={fp0603} schSectionName={section} {...pcbPlacement("C13")} />
+    <capacitor name="C14" capacitance="10uF" footprint={fp0603} schSectionName={section} {...pcbPlacement("C14")} />
+    <resistor name="R12" resistance="10k" footprint={fp0603} schSectionName={section} {...pcbPlacement("R12")} />
+    <resistor name="R13" resistance="4.7k" footprint={fp0603} schSectionName={section} {...pcbPlacement("R13")} />
+    <resistor name="R14" resistance="10k" footprint={fp0603} schSectionName={section} {...pcbPlacement("R14")} />
+    <connector name="J8" footprint="pinrow6_p2.54" obstructsWithinBounds={false} pinLabels={{ pin1: ["GND"], pin2: ["V3V3"], pin3: ["RXD2"], pin4: ["TXD2"], pin5: ["SDA"], pin6: ["SCL"] }} schSectionName={section} {...pcbPlacement("J8")} />
+    <connector name="J9" footprint="pinrow6_p2.54" obstructsWithinBounds={false} pinLabels={{ pin1: ["GND"], pin2: ["BATT"], pin3: ["SRV1"], pin4: ["SRV2"], pin5: ["SRV3"], pin6: ["SRV4"] }} schSectionName={section} {...pcbPlacement("J9")} />
     <trace from=".U9 > .VDD" to="net.V3V3" /><trace from=".U9 > .VLOGIC" to="net.V3V3" />
     <trace from=".U9 > .GND" to="net.GND" /><trace from=".U9 > .CLKIN" to="net.GND" /><trace from=".U9 > .FSYNC" to="net.GND" />
     <trace from=".U9 > .SDA" to="net.SDA" /><trace from=".U9 > .SCL" to="net.SCL" /><trace from=".U9 > .INT" to="net.SRV_2" />

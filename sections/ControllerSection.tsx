@@ -1,3 +1,4 @@
+import { pcbPlacement } from "../board/PcbPlacement"
 import { ESP32_WROOM_32_N4 } from "../imports/ESP32_WROOM_32_N4"
 
 const fp0603 = "0603"
@@ -6,12 +7,12 @@ const section = "ESP32 Controller"
 export const ControllerSection = () => (
   <>
     <schematicsection name={section} />
-    <ESP32_WROOM_32_N4 name="U8" schSectionName={section} />
-    <capacitor name="C9" capacitance="10uF" footprint={fp0603} schSectionName={section} />
-    <capacitor name="C10" capacitance="1uF" footprint={fp0603} schSectionName={section} />
-    <capacitor name="C11" capacitance="100nF" footprint={fp0603} schSectionName={section} />
-    <resistor name="R10" resistance="10k" footprint={fp0603} schSectionName={section} />
-    <resistor name="R11" resistance="10k" footprint={fp0603} schSectionName={section} />
+    <ESP32_WROOM_32_N4 name="U8" obstructsWithinBounds={false} schSectionName={section} {...pcbPlacement("U8")} />
+    <capacitor name="C9" capacitance="10uF" footprint={fp0603} schSectionName={section} {...pcbPlacement("C9")} />
+    <capacitor name="C10" capacitance="1uF" footprint={fp0603} schSectionName={section} {...pcbPlacement("C10")} />
+    <capacitor name="C11" capacitance="100nF" footprint={fp0603} schSectionName={section} {...pcbPlacement("C11")} />
+    <resistor name="R10" resistance="10k" footprint={fp0603} schSectionName={section} {...pcbPlacement("R10")} />
+    <resistor name="R11" resistance="10k" footprint={fp0603} schSectionName={section} {...pcbPlacement("R11")} />
     <trace from=".U8 > .3V3" to="net.V3V3" />
     <trace from=".U8 > .GND1" to="net.GND" /><trace from=".U8 > .GND2" to="net.GND" />
     <trace from=".U8 > .GND3" to="net.GND" /><trace from=".U8 > .GND4" to="net.GND" />

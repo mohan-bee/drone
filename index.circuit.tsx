@@ -1,3 +1,4 @@
+import { Fragment } from "react"
 import {
   droneBoardCutouts,
   droneBoardOutline,
@@ -20,12 +21,13 @@ export default () => (
     schMaxTraceDistance="8mm"
   >
     {droneBoardCutouts.map((points, index) => (
-      <cutout
-        key={`drone-frame-cutout-${index + 1}`}
-        name={`CUTOUT${index + 1}`}
-        shape="polygon"
-        points={points}
-      />
+      <Fragment key={`drone-frame-cutout-${index + 1}`}>
+        <cutout
+          name={`CUTOUT${index + 1}`}
+          shape="polygon"
+          points={points}
+        />
+      </Fragment>
     ))}
     <PowerSection />
     <OnOffSection />
