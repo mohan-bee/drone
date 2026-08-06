@@ -1,3 +1,4 @@
+import { pcbPlacement } from "../board/PcbPlacement"
 import { K3_1280S_F1 } from "../imports/K3_1280S_F1"
 
 const section = "On/Off Circuit"
@@ -8,14 +9,14 @@ export const OnOffSection = () => (
     <K3_1280S_F1
       name="SW1"
       schSectionName={section}
-      pcbX="30mm"
-      pcbY="-26mm"
+      {...pcbPlacement("SW1")}
     />
     <resistor
       name="R2"
       resistance="100k"
       footprint="0603"
       schSectionName={section}
+      {...pcbPlacement("R2")}
     />
 
     <trace from="net.VBUS" to=".R2 > .pin1" />
