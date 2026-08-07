@@ -15,7 +15,8 @@ import { UsbUartSection } from "./sections/UsbUartSection"
 export default () => (
   <board
     outline={droneBoardOutline}
-    routingDisabled
+    autorouter={{ allowViaInPad: true }}
+    isViaInPadAllowed
     schAutoLayoutEnabled
     schTraceAutoLabelEnabled
     schMaxTraceDistance="8mm"
