@@ -38,8 +38,30 @@ const Motor = ({ n }: { n: 1 | 2 | 3 | 4 }) => {
       <SM02B_GHS_TB_LF__SN_ name={connector} schSectionName={section} symbol={undefined} schWidth="1.2mm" schHeight="0.6mm" {...pcbPlacement(connector)} />
       <trace from={`.${transistor} > .G`} to={`net.MOT_${n}`} /><trace from={`.${transistor} > .S`} to="net.GND" /><trace from={`.${transistor} > .D`} to={`net.MOTOR_${n}_NEG`} />
       <trace from={`.${resistor} > .pin2`} to={`net.MOT_${n}`} /><trace from={`.${resistor} > .pin1`} to="net.GND" />
-      <trace from={`.${diode} > .cathode`} to="net.BATT" /><trace from={`.${diode} > .anode`} to={`net.MOTOR_${n}_NEG`} />
-      <trace from={`.${capacitor} > .pin1`} to="net.BATT" /><trace from={`.${capacitor} > .pin2`} to={`net.MOTOR_${n}_NEG`} />
+      <trace
+        from={`.${diode} > .cathode`}
+        to={n === 1 ? ".J2 > .pin2" : "net.BATT"}
+        pcbPathRelativeTo={n === 1 ? `.${diode} > .cathode` : undefined}
+        pcbPath={n === 1 ? [
+          { x: -1.05, y: 0, via: true, fromLayer: "top", toLayer: "bottom" },
+          { x: -1.05, y: 0 },
+          { x: 6.714022337346712, y: 8.977361517629571 },
+          { x: 6.714022337346712, y: 8.977361517629571, via: true, fromLayer: "bottom", toLayer: "top" },
+          { x: 6.714022337346712, y: 8.977361517629571 },
+        ] : undefined}
+      /><trace from={`.${diode} > .anode`} to={`net.MOTOR_${n}_NEG`} />
+      <trace
+        from={`.${capacitor} > .pin1`}
+        to={n === 4 ? ".J4 > .pin1" : "net.BATT"}
+        pcbPathRelativeTo={n === 4 ? `.${capacitor} > .pin1` : undefined}
+        pcbPath={n === 4 ? [
+          { x: -0.825, y: 0, via: true, fromLayer: "top", toLayer: "bottom" },
+          { x: -0.825, y: 0 },
+          { x: -1.4284324825032115, y: -5.502713930054838 },
+          { x: -1.4284324825032115, y: -5.502713930054838, via: true, fromLayer: "bottom", toLayer: "top" },
+          { x: -1.4284324825032115, y: -5.502713930054838 },
+        ] : undefined}
+      /><trace from={`.${capacitor} > .pin2`} to={`net.MOTOR_${n}_NEG`} />
       <trace from={`.${connector} > .pin${battPin}`} to="net.BATT" /><trace from={`.${connector} > .pin${motorPin}`} to={`net.MOTOR_${n}_NEG`} />
     </>
   )

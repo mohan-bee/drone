@@ -39,7 +39,14 @@ export const PowerSection = () => (
     <trace from=".J1 > .SHELL1" to="net.GND" /><trace from=".J1 > .SHELL2" to="net.GND" />
     <trace from=".J1 > .SHELL3" to="net.GND" /><trace from=".J1 > .SHELL4" to="net.GND" />
     <trace from=".J1 > .DP1" to="net.DP" /><trace from=".J1 > .DP2" to="net.DP" />
-    <trace from=".J1 > .DM1" to="net.DM" /><trace from=".J1 > .DM2" to="net.DM" />
+    <trace
+      from=".J1 > .DM1"
+      to=".U6 > .D_NEG"
+      pcbRouteHints={[
+        { x: 0.423, y: 15.3 },
+        { x: 0.423, y: 14.7 },
+      ]}
+    /><trace from=".J1 > .DM2" to="net.DM" />
     <trace from=".D1 > .cathode" to="net.VBUS" /><trace from=".D1 > .anode" to="net.V5" />
     <trace from=".U2 > .pin2" to="net.VBUS" /><trace from=".U2 > .pin1" to="net.BATT" /><trace from=".U2 > .pin3" to="net.V5" />
     <trace from="net.V5" to=".U1 > .pin1" /><trace from=".U1 > .pin2" to="net.GND" />

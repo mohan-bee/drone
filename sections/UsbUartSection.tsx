@@ -19,7 +19,10 @@ export const UsbUartSection = () => (
     <resistor name="R9" resistance="1k" footprint={fp0603} schSectionName={section} {...pcbPlacement("R9")} />
     <DDC114TU_7_F name="U7" schSectionName={section} {...pcbPlacement("U7")} />
     <trace from=".U6 > .D_POS" to="net.DP" /><trace from=".U6 > .D_NEG" to="net.DM" />
-    <trace from=".U6 > .VREGIN" to="net.VBUS" /><trace from=".U6 > .GND" to="net.GND" /><trace from=".U6 > .EP" to="net.GND" />
+    <trace from=".U6 > .VREGIN" to="net.VBUS" /><trace from=".U6 > .GND" to="net.GND" /><trace
+      from=".U6 > .EP"
+      to="net.GND"
+    />
     <trace from=".U6 > .TXD" to=".R8 > .pin2" /><trace from=".R8 > .pin1" to="net.RX" />
     <trace from=".U6 > .RXD" to=".R9 > .pin2" /><trace from=".R9 > .pin1" to="net.TX" />
     <trace from=".U6 > .RTS" to="net.RTS" /><trace from=".U6 > .DTR" to="net.DTR" />
